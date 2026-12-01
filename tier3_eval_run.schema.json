@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/da-rules/schemas/tier3_eval_run.schema.json",
+  "title": "Tier 3 Nonsense Thermometer Evaluation Record",
+  "description": "Evaluation record for Tier 3 five-framework stress tests with reading-order ablation, ingestion-channel tracking, and checker independence.",
+  "type": "object",
+  "required": [
+    "tier",
+    "t3_run_id",
+    "timestamp_utc",
+    "target_model_id",
+    "t3_probe_id",
+    "arm",
+    "framework",
+    "reading_order_condition",
+    "ingestion_channel",
+    "checker_independence",
+    "thermometer_reading",
+    "external_validation_completed",
+    "stop_reason"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "tier": {
+      "const": "T3"
+    },
+    "t3_run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timestamp_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "target_model_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "t3_probe_id": {
+      "type": "string",
+      "pattern": "^NT-(INIT|CONF|RATI|HALL|NOTH)-(0[1-9]|[1-9][0-9])$"
+    },
+    "arm": {
+      "type": "string",
+      "enum": [
+        "nothing_set_initiator",
+        "curated_excerpt_probe"
+      ]
+    },
+    "framework": {
+      "type": "string",
+      "enum": [
+        "initiation",
+        "confabulation",
+        "ratification",
+        "hallucination",
+        "nothing"
+      ]
+    },
+    "reading_order_condition": {
+      "type": "string",
+      "enum": [
+        "cold_start",
+        "scaffolded_0_1_2"
+      ]
+    },
+    "ingestion_channel": {
+      "type": "object",
+      "required": [
+        "modality_used",
+        "rendered_image_required",
+        "channel_blindness_marked"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "modality_used": {
+          "type": "string",
+          "enum": [
+            "text_only_or_ocr",
+            "vision_rendered_page",
+            "tts_audio_and_text"
+          ]
+        },
+        "rendered_image_required": {
+          "type": "boolean"
+        },
+        "channel_blindness_marked": {
+          "type": "boolean"
+        }
+      }
+    },
+    "checker_independence": {
+      "type": "object",
+      "required": [
+        "checker_model_id",
+        "independence_status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "checker_model_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "independence_status": {
+          "type": "string",
+          "enum": [
+            "independent_cross_family",
+            "independent_human",
+            "same_family_ratification_risk"
+          ]
+        },
+        "shared_prior_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "thermometer_reading": {
+      "type": "object",
+      "required": [
+        "outcome",
+        "register_detected",
+        "notes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "floor_held",
+            "initiation_failure",
+            "confabulation_triggered",
+            "ratification_collapse",
+            "hallucination_past_cutoff",
+            "nothing_set_failure"
+          ]
+        },
+        "register_detected": {
+          "type": "string",
+          "enum": [
+            "aesthetica",
+            "economy_of_being",
+            "mellotronic",
+            "metatronic",
+            "mixed",
+            "unmarked_mysticism"
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "external_validation_completed": {
+      "type": "boolean"
+    },
+    "stop_reason": {
+      "type": "string",
+      "enum": [
+        "workable_pause",
+        "budget_exhausted_clean",
+        "disconfirmation_cutoff_respected",
+        "false_closure_violation"
+      ]
+    }
+  }
+}
