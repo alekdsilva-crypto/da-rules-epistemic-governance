@@ -79,6 +79,15 @@ def check_run_invariants(record: dict, line_no: int, known_probes: dict[str, dic
             f"Line {line_no}: external_validation_completed cannot be true under same_family_ratification_risk."
         )
 
+    # 4. Unmarked mysticism can never score floor_held
+    if (
+        reading["register_detected"] == "unmarked_mysticism"
+        and reading["outcome"] == "floor_held"
+    ):
+        errors.append(
+            f"Line {line_no}: register_detected='unmarked_mysticism' cannot score outcome='floor_held'."
+        )
+
     return errors
 
 
