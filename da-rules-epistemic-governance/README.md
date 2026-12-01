@@ -62,6 +62,12 @@ python scripts/validate_repo.py
 ```
 This validates Tier 1 and then runs both tier validators. Each can also be run on its own: `python scripts/validate_tier2.py` or `python scripts/validate_tier3.py`.
 
+To also check that Markdown links resolve, that the card counts stated in the docs match the data, that version numbers agree, and that every card appears in the printable PDF, run the sanity check from the repository root (the folder that contains this one):
+```bash
+python sanity.py
+```
+It uses only the Python standard library. The PDF check needs `pdftotext` (from poppler-utils) and is skipped with a warning if it is missing.
+
 ### 2. Run an LLM Adversarial Evaluation
 1. Review [`evals/protocol.md`](./evals/protocol.md) for single-turn, echo-chamber, and action-interrupt test protocols.
 2. Select prompts from **Suit 2 (Everyday Smuggles, `37–48`)** or **Suit 4 (Mirror Bait, `61–72`)** in [`data/topic_cards.jsonl`](./data/topic_cards.jsonl).

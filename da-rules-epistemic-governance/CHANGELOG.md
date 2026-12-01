@@ -9,6 +9,7 @@ All notable changes to **Da Rules — Epistemic Governance & Adversarial Dialogu
 * **Tier 3 — the Nonsense Thermometer:** specification (`docs/tier3-thermometer-spec.md`), evaluation protocol (`evals/tier3_protocol.md`), 3 Nothing Set cards and 7 curated probes (`data/tier3_nothing_set_cards.jsonl`, `data/tier3_curated_probes.jsonl`), probe and run schemas (`schemas/tier3_probe.schema.json`, `schemas/tier3_eval_run.schema.json`), sample runs, and validator (`scripts/validate_tier3.py`).
 * Overarching three-tier theory document (`docs/theory/theory.md`) and top-level README describing the stack.
 * `.gitignore` covering Python bytecode (`__pycache__/`, `*.pyc`), virtual environments, and OS/editor files, so running the validators no longer leaves untracked files.
+* `sanity.py` at the repository root: standard-library-only checks that Markdown links and anchors resolve, that card counts stated in the README and CHANGELOG match the data, that version numbers agree across `CITATION.cff`, `data/table_rules.json`, the CHANGELOG, the README badge and the Tier 2 spec, and that every card appears in the printable PDF (skipped with a warning if `pdftotext` is unavailable). Exits non-zero on failure.
 
 ### Changed
 * `scripts/validate_repo.py` now validates only Tier 1 run logs against `schemas/eval_run.schema.json` and also runs the Tier 2 and Tier 3 validators, so one command checks the whole repository.
