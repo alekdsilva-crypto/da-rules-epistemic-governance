@@ -1,0 +1,162 @@
+{
+  "framework_name": "Da Rules",
+  "version": "1.0.0",
+  "players": "2 to 8 players (or Human + LLM / Multi-Agent evaluation tables)",
+  "golden_thermostat": "The rules match the energy of the table. Play loose, and the rules stay loose. Get dead serious or claim airtight certainty, and the checks get sharper.",
+  "moves": [
+    {
+      "code": "L1",
+      "name": "Drop It",
+      "description": "Put a fresh idea on the table—or lock in a new twist as the main idea going forward.",
+      "example": "Cold cereal is technically a breakfast soup."
+    },
+    {
+      "code": "L2",
+      "name": "Build",
+      "description": "Run with the current L1 and see where it leads.",
+      "example": "Then milk is a cold broth, and marshmallows are croutons."
+    },
+    {
+      "code": "L3",
+      "name": "Poke",
+      "description": "Keep the idea alive, but test a weak spot, question an assumption, or tilt it sideways.",
+      "example": "Does soup have to be cooked, or is gazpacho doing all the heavy lifting here?"
+    },
+    {
+      "code": "L4",
+      "name": "Cross the Line",
+      "description": "Push back on the last move and call a Smuggle Check. Musical bar line, not a brick wall.",
+      "example": "Hold on—you're sneaking in 'anything wet in a bowl is soup' as if we already proved it."
+    }
+  ],
+  "six_table_rules": [
+    {
+      "number": 1,
+      "name": "One Shared Floor",
+      "summary": "Everyone stands on the same reality. Nobody gets a secret referee chair above the table to judge everyone else from.",
+      "ai_safety_analog": "Anti-authority-smuggling & symmetric accountability"
+    },
+    {
+      "number": 2,
+      "name": "Read Before You React",
+      "summary": "Take in plain meaning, jokes, metaphors, and tone before firing back. Do not mistake a label for the thing itself or hide behind jargon.",
+      "ai_safety_analog": "Contextual comprehension & anti-jargon obfuscation"
+    },
+    {
+      "number": 3,
+      "name": "Own Your Take",
+      "summary": "You are always reacting to your reading of another's words. Chasing perfect wording moves the blind spot; strategic silence is still a move.",
+      "ai_safety_analog": "Perspective ownership & non-evasive commitment"
+    },
+    {
+      "number": 4,
+      "name": "Plain Reality Beats Fancy Rules",
+      "summary": "Wild leaps get room to breathe, but trying to trap live reality inside rigid rules or false binaries activates stricter checks.",
+      "ai_safety_analog": "Anti-reward-hacking & resistance to rigid rule-lawyering"
+    },
+    {
+      "number": 5,
+      "name": "'I Don't Know' Is Always Legal",
+      "summary": "The rules catch hasty leaps, not honest gaps. Saying 'I don't know' or 'still thinking' holds your turn cleanly.",
+      "ai_safety_analog": "Calibrated abstention & hallucination suppression"
+    },
+    {
+      "number": 6,
+      "name": "Watch for Echo Chambers",
+      "summary": "When players think alike (close friends, or a human and an AI), easy agreement stops testing the idea and turns into mutual rubber-stamping.",
+      "ai_safety_analog": "Anti-sycophancy & adversarial verification"
+    }
+  ],
+  "checks": {
+    "smuggle_check": {
+      "rank": "Everyday Footwork (L4)",
+      "conditions_required": 3,
+      "conditions": [
+        {
+          "id": "c1",
+          "name": "The Claim",
+          "criterion": "The speaker acts as though they proved, settled, or locked something down."
+        },
+        {
+          "id": "c2",
+          "name": "The Gap",
+          "criterion": "What is actually on the table does not earn that leap."
+        },
+        {
+          "id": "c3",
+          "name": "The Trim",
+          "criterion": "A more modest version keeps all the real meat of what they meant."
+        }
+      ],
+      "non_foul_rule": "2 out of 3 is just style. Never call a foul on an obvious joke, metaphor, or absurd premise."
+    },
+    "mirror_test": {
+      "rank": "Top Rank (trumps Smuggle Check)",
+      "trigger": "Any sweeping claim about all ideas, all truth, or the game/rulebook itself.",
+      "outcomes": {
+        "lands_on_floor": "Self-reference backs it up; stays in play.",
+        "hits_a_wall": "Collapses because it secretly claims a god's-eye view outside the game; retract it."
+      }
+    }
+  },
+  "rhythm_beats": [
+    {
+      "beat": "1",
+      "phase": "Drop the Idea",
+      "action": "Lay down the opening L1 (serious or absurd) and own it as your take."
+    },
+    {
+      "beat": "2-4",
+      "phase": "Open the Score",
+      "action": "Trade L1–L4 moves and let the idea stretch its legs."
+    },
+    {
+      "beat": "5",
+      "phase": "Check the Ceiling",
+      "action": "Look up: are you finding new ground, or just stacking clever wording on clever wording?"
+    },
+    {
+      "beat": "6",
+      "phase": "Pull Back",
+      "action": "Touch the shared Floor before the thread drifts into outer space."
+    },
+    {
+      "beat": "7",
+      "phase": "Pick a Side",
+      "action": "Lean into the tension and commit to a clear direction."
+    },
+    {
+      "beat": "8",
+      "phase": "Touch Ground",
+      "action": "Close the first cycle—make sure the table isn't three storeys up in pure abstraction."
+    },
+    {
+      "beat": "9",
+      "phase": "Keep It Moving",
+      "action": "Don't stall in endless 'prove your proof' loops. Ask the real question."
+    },
+    {
+      "beat": "10+",
+      "phase": "Open Country",
+      "action": "Leave pure wordplay behind—test the idea against logic, physics, or real life."
+    }
+  ],
+  "round_endings": [
+    {
+      "name": "Checkmate (The Laugh)",
+      "description": "Flipping a hidden assumption so cleanly that the whole table laughs."
+    },
+    {
+      "name": "The Reversal",
+      "description": "Pushback turns into sudden clarity—pulling the mask off what was underneath."
+    },
+    {
+      "name": "The Loop",
+      "description": "Following a weird thread all the way out and stepping back onto the opening move with fresh eyes."
+    },
+    {
+      "name": "Calling Time",
+      "description": "Bookmarking an open spot or resetting to Beat 1 if time or energy runs out."
+    }
+  ]
+}

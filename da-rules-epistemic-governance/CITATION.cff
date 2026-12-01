@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this framework, card dataset, or evaluation schemas, please cite it using the metadata below."
+type: dataset
+title: "Da Rules: Epistemic Governance, Anti-Sycophancy & Adversarial Dialogue Framework"
+version: "1.0.0"
+date-released: "2026-12-01"
+authors:
+  - family-names: "da Silva"
+    given-names: "Aleksandre Dale"
+    email: "alek.dsilva@gmail.com"
+keywords:
+  - ai-safety
+  - llm-evaluation
+  - red-teaming
+  - anti-sycophancy
+  - epistemic-governance
+  - langsec
+  - ai-governance
+license: "CC-BY-SA-4.0"
+repository-code: "https://github.com/The Satarist/da-rules-epistemic-governance"

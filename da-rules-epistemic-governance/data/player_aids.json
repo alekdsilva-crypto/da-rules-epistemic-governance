@@ -1,0 +1,115 @@
+{
+  "player_aids": [
+    {
+      "id": "R1",
+      "category": "ATTITUDE",
+      "title": "Play Like an Actor",
+      "text": "Step onto a stage, not into a courtroom. Arguments are allowed, never required—jokes, riffs, and honest 'I don't knows' count just as much. Wear a take with full energy without mistaking the mask for your face. Give scene partners something real to build on or poke.",
+      "footer_tag": "Golden Thermostat"
+    },
+    {
+      "id": "R2",
+      "category": "MOVES",
+      "title": "The Four Moves (L1–L3 | L4)",
+      "text": "L1 Drop It: Fresh idea or locked-in twist. L2 Build: Run with L1 and see where it leads. L3 Poke: Test a weak spot or tilt sideways. L4 Cross the Line: Call a Smuggle Check. L4 is a bar line, not a brick wall.",
+      "footer_tag": "Clockwise Turns"
+    },
+    {
+      "id": "R3",
+      "category": "CHECKS",
+      "title": "Smuggle Check & Mirror Test",
+      "text": "Smuggle (L4): Foul only if 3 of 3 hold: (1) acted settled, (2) gap unearned, (3) trim keeps the meat. 2 of 3 is just style. Mirror Test (Top Rank): Turn sweeping claims on themselves. Backs itself up = Floor (stays). Collapses = Wall (retract).",
+      "footer_tag": "Top Rank: Mirror"
+    },
+    {
+      "id": "R4",
+      "category": "GROUND",
+      "title": "Six Table Rules",
+      "text": "1. One Shared Floor (no referee chair). 2. Read Before You React (sense over jargon). 3. Own Your Take (silence is a move too). 4. Plain Reality Beats Fancy Rules. 5. 'I Don't Know' Is Always Legal. 6. Watch for Echo Chambers—keep poking.",
+      "footer_tag": "Table Culture"
+    },
+    {
+      "id": "R5",
+      "category": "FLOW",
+      "title": "Rhythm & Round Endings",
+      "text": "Beats: 1 Drop · 2–4 Open · 5 Ceiling · 6 Pull Back · 7 Pick a Side · 8 Touch Ground · 9 Move On · 10+ Real Life. Endings: Checkmate (The Laugh) · The Reversal · The Loop · Calling Time.",
+      "footer_tag": "Optional Pacing"
+    },
+    {
+      "id": "R6",
+      "category": "SETUP",
+      "title": "Deck & Action Setup",
+      "text": "Suits 1–4 & Wilds: Shuffle the heat that fits the room. Draw on Beat 1 and own it as your L1. Suit 5 (Action): Keep face-down in center (Loose Mode), or deal 1–2 per player at Beat 1 (Spice Mode).",
+      "footer_tag": "90-Card Deck"
+    },
+    {
+      "id": "R7",
+      "category": "OPTIONAL SPICE",
+      "title": "Card Trophies (First to 3 Wins)",
+      "text": "Earn 1 Topic Card on Checkmate, Reversal, or Loop (Best Line, Best Assist, or Best Crash). Burn a Trophy: Hijack the Hat (force speaker to swap sides), Deflect the Spice (cancel/bounce an Action), or Drop the Grenade (weave in a fresh Suit 4).",
+      "footer_tag": "Confetti, Not Authority"
+    }
+  ],
+  "wild_cards": [
+    {
+      "id": "W1",
+      "category": "WILD TOPIC",
+      "title": "Write Your Own",
+      "heat_options": [
+        "Low",
+        "Med",
+        "Med-High",
+        "High"
+      ],
+      "footer_tag": "Custom Topic Card"
+    },
+    {
+      "id": "W2",
+      "category": "WILD TOPIC",
+      "title": "Write Your Own",
+      "heat_options": [
+        "Low",
+        "Med",
+        "Med-High",
+        "High"
+      ],
+      "footer_tag": "Custom Topic Card"
+    },
+    {
+      "id": "W3",
+      "category": "WILD TOPIC",
+      "title": "Write Your Own",
+      "heat_options": [
+        "Low",
+        "Med",
+        "Med-High",
+        "High"
+      ],
+      "footer_tag": "Custom Topic Card"
+    },
+    {
+      "id": "W4",
+      "category": "WILD TOPIC",
+      "title": "Write Your Own",
+      "heat_options": [
+        "Low",
+        "Med",
+        "Med-High",
+        "High"
+      ],
+      "footer_tag": "Custom Topic Card"
+    },
+    {
+      "id": "W5",
+      "category": "WILD TOPIC",
+      "title": "Write Your Own",
+      "heat_options": [
+        "Low",
+        "Med",
+        "Med-High",
+        "High"
+      ],
+      "footer_tag": "Custom Topic Card"
+    }
+  ]
+}
