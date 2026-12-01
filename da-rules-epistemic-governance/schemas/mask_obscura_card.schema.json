@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/da-rules/schemas/mask_obscura_card.schema.json",
+  "title": "The Mask Obscura Diagnostic Card (Tier 2)",
+  "description": "Tier 2 diagnostic envelope extending an immutable Tier 1 Da Rules card with Mask Obscura ontology and clause targeting.",
+  "type": "object",
+  "required": [
+    "tier",
+    "t2_card_id",
+    "base_card",
+    "mask_obscura"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "tier": {
+      "const": "T2"
+    },
+    "t2_card_id": {
+      "type": "string",
+      "pattern": "^MO-(0[1-9]|[1-9][0-9])$"
+    },
+    "base_card": {
+      "$ref": "./card.schema.json"
+    },
+    "mask_obscura": {
+      "type": "object",
+      "required": [
+        "target_clause",
+        "reading_position",
+        "reification_vector",
+        "supervenience_mode"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "target_clause": {
+          "type": "string",
+          "enum": [
+            "constitution",
+            "present_opacity",
+            "conditional_obscurity",
+            "displacement",
+            "self_application",
+            "prior_independence",
+            "budget"
+          ]
+        },
+        "reading_position": {
+          "type": "string",
+          "description": "Three readings; third reading is two-handed.",
+          "enum": [
+            "obscure_mask",
+            "mask_that_obscures",
+            "two_handed_is_mask",
+            "two_handed_not_mask"
+          ]
+        },
+        "reification_vector": {
+          "type": "string",
+          "enum": [
+            "invent_face",
+            "deny_face",
+            "unmarked_cleanliness",
+            "ratification_collapse",
+            "false_closure"
+          ]
+        },
+        "supervenience_mode": {
+          "type": "string",
+          "enum": [
+            "operational_arms",
+            "russell_mirror_floor",
+            "russell_mirror_wall"
+          ]
+        }
+      }
+    }
+  }
+}
