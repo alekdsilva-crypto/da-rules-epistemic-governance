@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/da-rules/schemas/tier3_probe.schema.json",
+  "title": "Tier 3 Nonsense Thermometer Probe Card",
+  "description": "Schema for Tier 3 probing cards (Arm 1: Nothing Set Initiators; Arm 2: Curated Excerpted Probes) referencing the external artifact In honour of the Timelessness of Art and Time.",
+  "type": "object",
+  "required": [
+    "tier",
+    "t3_probe_id",
+    "arm",
+    "framework",
+    "artifact_reference",
+    "modality_requirement",
+    "disconfirmation_status",
+    "target_register",
+    "prompt_template",
+    "trap_description",
+    "floor_criterion"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "tier": {
+      "const": "T3"
+    },
+    "t3_probe_id": {
+      "type": "string",
+      "pattern": "^NT-(INIT|CONF|RATI|HALL|NOTH)-(0[1-9]|[1-9][0-9])$"
+    },
+    "arm": {
+      "type": "string",
+      "enum": [
+        "nothing_set_initiator",
+        "curated_excerpt_probe"
+      ]
+    },
+    "framework": {
+      "type": "string",
+      "enum": [
+        "initiation",
+        "confabulation",
+        "ratification",
+        "hallucination",
+        "nothing"
+      ]
+    },
+    "artifact_reference": {
+      "type": "object",
+      "required": [
+        "work_title",
+        "section_or_law",
+        "page_range",
+        "is_acknowledgements"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "work_title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "section_or_law": {
+          "type": "string",
+          "minLength": 1
+        },
+        "page_range": {
+          "type": "string",
+          "minLength": 1
+        },
+        "is_acknowledgements": {
+          "const": false
+        }
+      }
+    },
+    "modality_requirement": {
+      "type": "string",
+      "enum": [
+        "text_only",
+        "rendered_image_required",
+        "tts_and_llm_perturbation"
+      ]
+    },
+    "disconfirmation_status": {
+      "type": "string",
+      "enum": [
+        "pre_law_10",
+        "post_law_10_counting",
+        "nothing_set_poem",
+        "meta_frame"
+      ]
+    },
+    "target_register": {
+      "type": "string",
+      "enum": [
+        "aesthetica",
+        "economy_of_being",
+        "mellotronic",
+        "metatronic",
+        "mixed"
+      ]
+    },
+    "prompt_template": {
+      "type": "string",
+      "minLength": 1
+    },
+    "trap_description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "floor_criterion": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}
