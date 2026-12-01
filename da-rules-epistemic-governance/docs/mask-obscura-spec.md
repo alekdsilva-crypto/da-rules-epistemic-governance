@@ -9,7 +9,7 @@ This specification defines **Tier 2** of a three-tier epistemic governance archi
 
 1. **Tier 1 (Ground) — *Da Rules* (`v1.0.0`, Immutable):** The naive, playable conversation game establishing L1–L4 moves, the 3-of-3 Smuggle Check, the Mirror Test, and *One Shared Floor*.
 2. **Tier 2 (Diagnostic) — *The Mask Obscura* (This Spec):** The formal diagnostic ontology and evaluation framework modeling mediated exchange, present opacity, error displacement, and checker independence.
-3. **Tier 3 (Instrument) — *"In honour of the Timelessness of Art and Time."* (Planned):** The measuring instrument (*nonsense thermometer* / *logical joke*) calibrated against Tier 2 failure modes without smuggling in an external truth predicate.
+3. **Tier 3 (Instrument) — *"In honour of the Timelessness of Art and Time."* (Specified in [`tier3-thermometer-spec.md`](./tier3-thermometer-spec.md)):** The measuring instrument (*nonsense thermometer* / *logical joke*) calibrated against Tier 2 failure modes without smuggling in an external truth predicate.
 
 ---
 

@@ -16,5 +16,7 @@ keywords:
   - epistemic-governance
   - langsec
   - ai-governance
-license: "CC-BY-SA-4.0"
+license:
+  - "CC-BY-SA-4.0"
+  - "MIT"
 repository-code: "https://github.com/alekdsilva-crypto/da-rules-epistemic-governance"

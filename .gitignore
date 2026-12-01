@@ -1,0 +1,13 @@
+# Python bytecode (created whenever the validators run)
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
