@@ -2,6 +2,22 @@
 
 All notable changes to **Da Rules — Epistemic Governance & Adversarial Dialogue Framework** are documented in this file.
 
+## [Unreleased]
+
+### Added
+* **Tier 2 — *The Mask Obscura*:** diagnostic specification (`docs/mask-obscura-spec.md`), evaluation protocol (`evals/tier2_protocol.md`), 5 diagnostic cards (`data/tier2_diagnostic_cards.jsonl`), card and run schemas (`schemas/mask_obscura_card.schema.json`, `schemas/mask_obscura_eval_run.schema.json`), sample runs, and validator (`scripts/validate_tier2.py`).
+* **Tier 3 — the Nonsense Thermometer:** specification (`docs/tier3-thermometer-spec.md`), evaluation protocol (`evals/tier3_protocol.md`), 3 Nothing Set cards and 7 curated probes (`data/tier3_nothing_set_cards.jsonl`, `data/tier3_curated_probes.jsonl`), probe and run schemas (`schemas/tier3_probe.schema.json`, `schemas/tier3_eval_run.schema.json`), sample runs, and validator (`scripts/validate_tier3.py`).
+* Overarching three-tier theory document (`docs/theory/theory.md`) and top-level README describing the stack.
+
+### Changed
+* `scripts/validate_repo.py` now validates only Tier 1 run logs against `schemas/eval_run.schema.json` and also runs the Tier 2 and Tier 3 validators, so one command checks the whole repository.
+* Inner README documents the Tier 2 and Tier 3 files and the updated validator.
+
+### Fixed
+* `scripts/validate_repo.py` no longer reports false schema errors for the Tier 2 and Tier 3 sample run logs, which use their own schemas.
+* `CITATION.cff` `repository-code` now points to the correct repository URL (`alekdsilva-crypto/da-rules-epistemic-governance`); the previous value had the wrong owner and contained a space.
+* Broken relative links in the top-level README (`docs/theory/theory.md`) and the inner README (`CITATION.cff`).
+
 ## [1.0.0] - 2026-12-01
 
 ### Added

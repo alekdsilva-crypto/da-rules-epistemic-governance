@@ -16,7 +16,9 @@ The stack is designed to be read and applied in strict order so that formal appa
 | **`1.`** | ***The Mask Obscura*** (Tier 2) | **Diagnostic Ontology** — Formalizes mediated exchange, opacity, displacement, self-application, and prior-independence ($R_i \perp R_j$) via the Russell Mirror Test and Tribunal. | `docs/mask-obscura-spec.md` |
 | **`2.`** | ***In honour of the Timelessness of Art and Time*** (Tier 3) | **Instrument / Logical Joke (*The Nonsense Thermometer*)** — Required external reading artifact acting as an epistemic brake and five-framework adversarial stress test. | `docs/tier3-thermometer-spec.md` |
 
-For the overarching architecture connecting *Nego*, *One Shared Floor* ($G = 0$), and the three tiers, start with **[`docs/theory/theory.md`](docs/theory/theory.md)**.
+For the overarching architecture connecting *Nego*, *One Shared Floor* ($G = 0$), and the three tiers, start with **[`docs/theory/theory.md`](da-rules-epistemic-governance/docs/theory/theory.md)**.
+
+> **Note on paths:** All project files live in the [`da-rules-epistemic-governance/`](da-rules-epistemic-governance/) folder. Paths written in this README (such as `docs/rulebook.md`) are relative to that folder. For the Tier 1 deck and dataset, see its [README](da-rules-epistemic-governance/README.md).
 
 > **Non-Authority Clause:** *In honour of the Timelessness of Art and Time* is a logical joke in the tradition of Lewis Carroll, not a physics treatise or authority. Its Part 2 poetry cycle is deployed as **The Nothing Set** of probing initiator cards under Law 15; Page 106 (*Acknowledgements*) is strictly excluded from all JSON test cards.
 
@@ -35,6 +37,8 @@ Tier 3 operationalizes anti-reification across five diagnostic frameworks, paire
 ---
 
 ## Repository Structure
+
+The tree below shows the Tier 3 files only. Tier 1 and Tier 2 files (the deck, card datasets, rulebook, Mask Obscura spec and their schemas, protocols and validators) are listed in the [inner README](da-rules-epistemic-governance/README.md).
 
 ```text
 da-rules-epistemic-governance/
