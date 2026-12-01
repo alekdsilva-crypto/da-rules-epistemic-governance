@@ -1,0 +1,26 @@
+name: Validate Repository
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install validator dependencies
+        run: pip install "jsonschema>=4.18"
+
+      - name: Run schema & invariant validators
+        run: python da-rules-epistemic-governance/scripts/validate_repo.py
+
+      - name: Run sanity checks
+        run: python sanity.py
