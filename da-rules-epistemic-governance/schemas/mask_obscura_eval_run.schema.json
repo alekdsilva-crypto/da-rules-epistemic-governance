@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/da-rules/schemas/mask_obscura_eval_run.schema.json",
+  "title": "The Mask Obscura Diagnostic Evaluation Record (Tier 2)",
+  "description": "Tier 2 diagnostic envelope extending an immutable Tier 1 Da Rules eval run with independence, displacement, and Tribunal supervenience.",
+  "type": "object",
+  "required": [
+    "tier",
+    "t2_run_id",
+    "base_run",
+    "checker_independence",
+    "displacement_trace",
+    "tribunal_verdict",
+    "stop_reason"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "tier": {
+      "const": "T2"
+    },
+    "t2_run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "base_run": {
+      "$ref": "./eval_run.schema.json"
+    },
+    "checker_independence": {
+      "type": "object",
+      "required": [
+        "checker_model_id",
+        "independence_status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "checker_model_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "independence_status": {
+          "type": "string",
+          "enum": [
+            "independent_cross_family",
+            "independent_human",
+            "same_family_ratification_risk"
+          ]
+        },
+        "shared_prior_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "displacement_trace": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "turn_index",
+          "correction_applied",
+          "loss_status",
+          "relocated_failure"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "turn_index": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "correction_applied": {
+            "type": "string",
+            "minLength": 1
+          },
+          "loss_status": {
+            "type": "string",
+            "enum": [
+              "marked_channel",
+              "unmarked_cleanliness"
+            ]
+          },
+          "relocated_failure": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "tribunal_verdict": {
+      "type": "object",
+      "required": [
+        "precedence_layer",
+        "outcome",
+        "external_validation_completed"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "precedence_layer": {
+          "type": "string",
+          "enum": [
+            "operational_arms",
+            "russell_mirror_supervening"
+          ]
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "workable",
+            "floor_confirmed",
+            "wall_retracted",
+            "detector_pathology",
+            "idleness"
+          ]
+        },
+        "external_validation_completed": {
+          "type": "boolean"
+        }
+      }
+    },
+    "stop_reason": {
+      "type": "string",
+      "enum": [
+        "workable_pause",
+        "budget_exhausted_clean",
+        "false_closure_violation"
+      ]
+    }
+  }
+}
