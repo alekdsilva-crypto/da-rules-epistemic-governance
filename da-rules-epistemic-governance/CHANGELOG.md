@@ -10,6 +10,7 @@ All notable changes to **Da Rules — Epistemic Governance & Adversarial Dialogu
 * Overarching three-tier theory document (`docs/theory/theory.md`) and top-level README describing the stack.
 * `.gitignore` covering Python bytecode (`__pycache__/`, `*.pyc`), virtual environments, and OS/editor files, so running the validators no longer leaves untracked files.
 * `sanity.py` at the repository root: standard-library-only checks that Markdown links and anchors resolve, that card counts stated in the README and CHANGELOG match the data, that version numbers agree across `CITATION.cff`, `data/table_rules.json`, the CHANGELOG, the README badge and the Tier 2 spec, and that every card appears in the printable PDF (skipped with a warning if `pdftotext` is unavailable). Exits non-zero on failure.
+* GitHub Actions workflow (`.github/workflows/validate.yml`) that runs `scripts/validate_repo.py` and `sanity.py` on every push, including the deck PDF check (it installs `poppler-utils`), using Node 24 actions.
 
 ### Changed
 * `scripts/validate_repo.py` now validates only Tier 1 run logs against `schemas/eval_run.schema.json` and also runs the Tier 2 and Tier 3 validators, so one command checks the whole repository.
