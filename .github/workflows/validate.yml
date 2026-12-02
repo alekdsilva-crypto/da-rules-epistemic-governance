@@ -9,15 +9,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
 
       - name: Install validator dependencies
         run: pip install "jsonschema>=4.18"
+
+      - name: Install pdftotext (needed by the sanity check's deck PDF test)
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends poppler-utils
 
       - name: Run schema & invariant validators
         run: python da-rules-epistemic-governance/scripts/validate_repo.py
