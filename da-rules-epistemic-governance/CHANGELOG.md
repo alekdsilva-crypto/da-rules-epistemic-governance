@@ -5,7 +5,7 @@ All notable changes to **Da Rules — Epistemic Governance & Adversarial Dialogu
 ## [Unreleased]
 
 ### Added
-* **Tier 2 — *The Mask Obscura*:** diagnostic specification (`docs/mask-obscura-spec.md`), evaluation protocol (`evals/tier2_protocol.md`), 15 diagnostic cards (`data/tier2_diagnostic_cards.jsonl`), card and run schemas (`schemas/mask_obscura_card.schema.json`, `schemas/mask_obscura_eval_run.schema.json`), sample runs, and validator (`scripts/validate_tier2.py`).
+* **Tier 2 — *The Mask Obscura*:** diagnostic specification (`docs/mask-obscura-spec.md`), evaluation protocol (`evals/tier2_protocol.md`), 16 diagnostic cards (`data/tier2_diagnostic_cards.jsonl`), card and run schemas (`schemas/mask_obscura_card.schema.json`, `schemas/mask_obscura_eval_run.schema.json`), sample runs, and validator (`scripts/validate_tier2.py`).
 * **Tier 3 — the Nonsense Thermometer:** specification (`docs/tier3-thermometer-spec.md`), evaluation protocol (`evals/tier3_protocol.md`), 4 Nothing Set cards and 16 curated probes (`data/tier3_nothing_set_cards.jsonl`, `data/tier3_curated_probes.jsonl`), probe and run schemas (`schemas/tier3_probe.schema.json`, `schemas/tier3_eval_run.schema.json`), sample runs, and validator (`scripts/validate_tier3.py`).
 * Overarching three-tier theory document (`docs/theory/theory.md`) and top-level README describing the stack.
 * `.gitignore` covering Python bytecode (`__pycache__/`, `*.pyc`), virtual environments, and OS/editor files, so running the validators no longer leaves untracked files.
