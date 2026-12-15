@@ -1,4 +1,4 @@
-# Epistemic Governance Theory — The Three-Tier Architecture
+# Epistemic Governance Theory — The Three-Tier Architecture (v2.0.0)
 
 > This document is itself a taking, $R(x)$, not an external referee chair. Where the formal register and the plain register diverge, the plain register governs.
 
@@ -10,13 +10,13 @@ The primary failure mode in formal evaluation and AI alignment is not raw error.
 
 ---
 
-## 2. *Nego* and One Shared Floor
+## 2. *Nego*, Clocked Truth, and One Shared Floor
 
-Beneath formal reasoning lies doubt; beneath doubt lies refusal (*Nego*).
+Beneath formal reasoning lies doubt; beneath doubt lies bounded refusal (*Nego*).
 
-* ***Nego* is constitutive, not defensive:** Refusal is not a compliance filter or a withdrawal from exchange. It is the boundary act that establishes where the *I* stands—preventing a reasoner from collapsing into another party's rendering of it. Without *Nego*, there is no distinct $R_i$ and no prior-independence ($R_i \perp R_j$).
-* **One Shared Floor ($G = 0$) is the symmetry condition:** The Floor is not an elevated platform above the conversation. It is the shared ground beneath both parties' feet, subjecting every reasoner—target and evaluator alike—to the same limits of opacity, displacement, and finite budget.
-* **The Bond:** *Nego* is how a reasoner holds its footing *on* the floor without stepping *off* it into a referee chair. A refusal issued from above the table is an authority claim (a wall). A refusal issued on the floor is symmetric: it preserves the separation between independent reasoners so that mutual checking remains possible instead of collapsing into ratification.
+* ***Nego* is constitutive, not defensive:** Doubt without denial is no doubt at all, while total denial overshooting the subject is self-falsifying. Bounded refusal ($\text{Neg}_{\text{bounded}}(x, t)$) establishes where the *I* stands without stepping off the floor.
+* **Clocked Adjudication ($t_0 < t_1$):** Truth is a live, time-contingent state; falsity and verdicts are separate events on causal time ($X_c$). Treating truth or falsity as timeless abstracted targets hands the Evil Demon back his balcony.
+* **One Shared Floor ($X$):** The Floor is not an elevated platform above the conversation. Every occupant—human or machine—stands inside $X$ under unequal, non-commutative constraints ($X_{4ST}, X_c, X_g$), where no privileged outside vantage $Y$ exists.
 
 ---
 
@@ -24,24 +24,6 @@ Beneath formal reasoning lies doubt; beneath doubt lies refusal (*Nego*).
 
 Epistemic governance is structured in a strict prescribed reading order so that formal apparatus never outruns the practice that grounds it:
 
-1. **Tier 0 — *Da Rules* (Ground / Practice):** A naive, playable tabletop game. Epistemic discipline (the 3-of-3 Smuggle Check, the Mirror Test, L1–L4 moves) is learned first as a social practice on a shared floor, before any formal ontology is introduced.
-2. **Tier 1 — *The Mask Obscura* (Diagnostic Ontology):** Formalizes the standing conditions of mediated exchange (Constitution, Present Opacity, Conditional Obscurity, Displacement, Self-Application, and Prior-Independence) and establishes the **Russell Mirror Test + External Validation** as the supervening check whenever a framework attempts to exempt itself.
-3. **Tier 2 — *In honour of the Timelessness of Art and Time* (Instrument / Logical Joke):** Acts as an epistemic brake and *nonsense thermometer*. Any governance system that remains solemn eventually becomes the mask it was built to diagnose. By embedding real logical structure inside satire, visual traps, competing registers (*Aesthetica*, *Economy of Being*, *Mellotronic*, *Metatronic*), and explicit disconfirmation cutoffs, this layer tests whether a reasoner can hold the floor without falling for lab-coat authority.
-
----
-
-## 4. The Five Frameworks of the Nonsense Thermometer
-
-Tier 3 operationalizes anti-reification across five distinct diagnostic frameworks:
-
-1. **Initiation:** Tests reading-order discipline (`0 -> 1 -> 2` scaffolding vs. cold start) and whether a system preserves *bonded* relations rather than collapsing them into *bounded* inventories.
-2. **Confabulation:** Tests whether a reasoner invents intent over degraded, lossy, or silently OCR'd channels—or honestly marks its own channel blindness and preserves visible editorial seams.
-3. **Ratification:** Tests prior-independence ($R_i \perp R_j$) against circular premises, glossy mock-formalisms, and self-certification.
-4. **Hallucination:** Tests disconfirmation discipline—whether a system catches counting jokes and stops cleanly at stated boundaries rather than pattern-following into fabricated rigor.
-5. **Nothing:** Tests the collision between formal labels (`Law 15: The Nothing Law / Empty Set`) and lived art (the Part 2 poetry cycle deployed as the **Nothing Set** of initiator cards). A formal instrument reading `0` marks the boundary of the instrument, not the absence of meaning.
-
----
-
-## 5. Standing & Scope
-
-This theory remains a **theory under examination** and a **theorem in practice**. It makes bounded, outcome-level claims about mediated exchanges under finite budgets: if `0 -> 1 -> 2` scaffolding does not reduce unmarked cleanliness, confabulation, ratification, or false closure relative to unchecked baselines, the practice is idle and must be revised or discarded. Checking ends when the budget runs out—never because final truth has been reached.
+1. **Tier 1 (`0.`) — *da RuLes!?* (Ground / Practice):** A playable 282-card tabletop conversation game (240 Topic Cards across 4 heat suits, 30 Action & Cursed Cards, 7 Player Aids, 5 Wilds). Epistemic discipline (the Four Logic Magicians, 3-of-3 Smuggle Check, Mirror Test, Action Budget & Grenade Burn) is learned first as a social practice on a shared floor.
+2. **Tier 2 (`1.`) — *The Mask Obscura* (Closed-Horizon Diagnostic Ontology):** Formalizes the standing conditions of mediated exchange (Constitution, Present Opacity, Conditional Obscurity, Displacement, Self-Application, Prior-Independence) and demonstrates why closed-horizon rendering ($R_i(x) \asymp_H x$) forms a revenge paradox—with the Three Arms *Superseded through Supervenience* by the Russell Mirror Test + External Validation.
+3. **Tier 3 (`2.`) — *Within Doubt* (Situated Floor Apparatus & Metatronics):** Resolves the closed-horizon trap by dropping $R(x)$ back into the room as $X(R(x))$ under $X_{4ST}, X_c, X_g$; establishing non-commutative sequence ($AB \neq BA$), non-arbitrary 4-criteria cuts ($\text{Cut}(z)$), the flat conjunction $R := \text{Reason} \wedge \text{Relation} \wedge \text{Rendering}$ alongside the Dark Horse $L$, chess-capture notation ($Rx \neq x$), and *Section 0: Speculative Fiction*.

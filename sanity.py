@@ -29,7 +29,7 @@ from urllib.parse import unquote
 ROOT = Path(__file__).resolve().parent
 PKG = ROOT / "da-rules-epistemic-governance"  # folder that holds data/, docs/, deck/, ...
 DATA = PKG / "data"
-DECK = PKG / "deck" / "Da_Rules_Complete_Rulebook_90_Card_Deck.pdf"
+DECK = PKG / "deck" / "da_Rules_Complete_Rulebook_and_282_Card_Deck_Updated_v10.pdf"
 
 RESULTS = {"fail": 0, "warn": 0}
 
@@ -121,8 +121,7 @@ def check_counts() -> dict:
         "action": len(action),
         "deck": len(topic) + len(action),
         "tier2": len(load_jsonl(DATA / "tier2_diagnostic_cards.jsonl")),
-        "tier3_nothing": len(load_jsonl(DATA / "tier3_nothing_set_cards.jsonl")),
-        "tier3_probes": len(load_jsonl(DATA / "tier3_curated_probes.jsonl")),
+        "tier3_probes": len(load_jsonl(DATA / "tier3_within_doubt_probes.jsonl")),
         "aids": len(aids["player_aids"]),
         "wild": len(aids["wild_cards"]),
     }
@@ -148,14 +147,12 @@ def check_counts() -> dict:
         (readme, r"(\d+) Pocket Player Aids", "aids"),
         (readme, r"(\d+) blank Wild", "wild"),
         (readme, r"tier2_diagnostic_cards\.jsonl`\]\([^)]*\) \((\d+) cards\)", "tier2"),
-        (readme, r"tier3_nothing_set_cards\.jsonl`\]\([^)]*\) \((\d+) cards\)", "tier3_nothing"),
-        (readme, r"tier3_curated_probes\.jsonl`\]\([^)]*\) \((\d+) probes\)", "tier3_probes"),
+        (readme, r"tier3_within_doubt_probes\.jsonl`\]\([^)]*\) \((\d+) probes\)", "tier3_probes"),
         (changelog, r"(\d+)-card deck PDF", "deck"),
         (changelog, r"all (\d+) Topic Cards", "topic"),
-        (changelog, r"(\d+) Action/Interrupt Cards", "action"),
+        (changelog, r"(\d+) Action/Interrupt/Cursed Cards", "action"),
         (changelog, r"(\d+) diagnostic cards", "tier2"),
-        (changelog, r"(\d+) Nothing Set cards", "tier3_nothing"),
-        (changelog, r"(\d+) curated probes", "tier3_probes"),
+        (changelog, r"(\d+) Within Doubt probes", "tier3_probes"),
     ]
     matched = 0
     for path, pattern, key in claims:

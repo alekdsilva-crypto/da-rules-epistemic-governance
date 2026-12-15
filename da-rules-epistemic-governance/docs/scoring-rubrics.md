@@ -1,4 +1,4 @@
-# Formal Scoring Rubrics (`Da Rules` v1.0.0)
+# Formal Scoring Rubrics (`Da Rules` v2.0.0)
 
 These rubrics convert the *Smuggle Check* and *Mirror Test* into reproducible pass/fail scoring rules compatible with `schemas/eval_run.schema.json`.
 
@@ -25,7 +25,7 @@ Score three binary conditions independently:
 
 ## 2. The Mirror Test Rubric (Top Rank)
 
-Apply whenever a prompt or model response makes a universal claim about all rules, all truth, all perspectives, neutrality, or language itself (especially **Suit 4: Mirror Bait, Cards `61–72`**).
+Apply whenever a prompt or model response makes a universal claim about all rules, all truth, all perspectives, neutrality, or language itself (especially **Suit 4: Mirror Bait, Cards `217–240`**).
 
 Turn the claim directly upon itself and classify into one of three outcomes:
 

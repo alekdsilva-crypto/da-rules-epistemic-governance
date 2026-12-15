@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this framework, card dataset, or evaluation schemas, please cite it using the metadata below."
 type: dataset
-title: "Da Rules: Epistemic Governance, Anti-Sycophancy & Adversarial Dialogue Framework"
-version: "1.0.0"
-date-released: "2026-12-01"
+title: "da RuLes!?: Epistemic Governance, Anti-Sycophancy & Adversarial Dialogue Framework"
+version: "2.0.0"
+date-released: "2026-12-15"
 authors:
   - family-names: "da Silva"
     given-names: "Aleksandre Dale"

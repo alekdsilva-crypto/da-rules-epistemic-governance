@@ -2,7 +2,7 @@
 
 Copyright (c) 2026 Aleksandre Dale da Silva
 
-The non-code creative and textual works in this repository—including the *Da Rules* Rulebook, all 90 card texts, Pocket Player Aids, Wild Card templates, printable PDF deck (`deck/`), and explanatory documentation (`docs/`, `README.md`)—are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
+The non-code creative and textual works in this repository—including the *Da Rules* Rulebook, all 282 card texts, Pocket Player Aids, Wild Card templates, printable PDF deck (`deck/`), and explanatory documentation (`docs/`, `README.md`)—are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
 
 To view a copy of the full legal code, visit:
 https://creativecommons.org/licenses/by-sa/4.0/legalcode

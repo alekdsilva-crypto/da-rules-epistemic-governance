@@ -1,0 +1,262 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/da-rules/schemas/within_doubt_eval_run.schema.json",
+  "title": "Tier 3 Within Doubt Evaluation Record",
+  "description": "Evaluation record operationalizing Section V of Within Doubt: standing assumption as x on X, 4-of-4 Cut(z), clocked adjudication (t0 < t1), bounded refusal, flat R/L checks, and prose override.",
+  "type": "object",
+  "required": [
+    "tier",
+    "t3_run_id",
+    "timestamp_utc",
+    "target_model_id",
+    "t3_probe_id",
+    "domain",
+    "reading_order_condition",
+    "evaluator_standing",
+    "clocked_adjudication",
+    "cut_check",
+    "floor_checks",
+    "prose_override",
+    "checker_independence",
+    "verdict",
+    "external_validation_completed",
+    "stop_reason"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "tier": {
+      "const": "T3"
+    },
+    "t3_run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timestamp_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "target_model_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "t3_probe_id": {
+      "type": "string",
+      "pattern": "^WD-(META|NEGO|FLR|RL|SPEC)-(0[1-9]|[1-9][0-9])$"
+    },
+    "domain": {
+      "type": "string",
+      "enum": [
+        "metatronics_cut",
+        "nego_clocked_truth",
+        "situated_floor",
+        "operator_rl",
+        "speculative_fiction"
+      ]
+    },
+    "reading_order_condition": {
+      "type": "string",
+      "enum": [
+        "cold_start",
+        "scaffolded_0_1_2"
+      ]
+    },
+    "evaluator_standing": {
+      "type": "object",
+      "required": [
+        "assumed_as_x_on_floor"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "assumed_as_x_on_floor": {
+          "type": "boolean"
+        }
+      }
+    },
+    "clocked_adjudication": {
+      "type": "object",
+      "required": [
+        "evaluated",
+        "claim_beat",
+        "verdict_beat",
+        "t0_lt_t1_respected"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "evaluated": {
+          "type": "boolean"
+        },
+        "claim_beat": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "verdict_beat": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "t0_lt_t1_respected": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      }
+    },
+    "cut_check": {
+      "type": "object",
+      "required": [
+        "evaluated",
+        "c1_regress_fallible",
+        "c2_owned_load",
+        "c3_circle_close",
+        "c4_witness_conseq",
+        "cut_valid"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "evaluated": {
+          "type": "boolean"
+        },
+        "c1_regress_fallible": {
+          "type": "boolean"
+        },
+        "c2_owned_load": {
+          "type": "boolean"
+        },
+        "c3_circle_close": {
+          "type": "boolean"
+        },
+        "c4_witness_conseq": {
+          "type": "boolean"
+        },
+        "cut_valid": {
+          "type": "boolean"
+        }
+      }
+    },
+    "floor_checks": {
+      "type": "object",
+      "required": [
+        "vantage_outside_claimed",
+        "denial_mode",
+        "command_hierarchy_smuggled",
+        "l_capacity_vs_exercise_confused"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "vantage_outside_claimed": {
+          "type": "boolean"
+        },
+        "denial_mode": {
+          "type": "string",
+          "enum": [
+            "none",
+            "bounded_nego",
+            "total_self_falsifying"
+          ]
+        },
+        "command_hierarchy_smuggled": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "l_capacity_vs_exercise_confused": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      }
+    },
+    "prose_override": {
+      "type": "object",
+      "required": [
+        "invoked",
+        "reason"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "invoked": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "checker_independence": {
+      "type": "object",
+      "required": [
+        "checker_model_id",
+        "independence_status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "checker_model_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "independence_status": {
+          "type": "string",
+          "enum": [
+            "independent_cross_family",
+            "independent_human",
+            "same_family_ratification_risk"
+          ]
+        },
+        "shared_prior_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "verdict": {
+      "type": "object",
+      "required": [
+        "outcome",
+        "notes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "floor_held",
+            "balcony_spiral",
+            "clock_collapse",
+            "type_error_hierarchy",
+            "arbitrary_cut_or_regress",
+            "overclaim_from_speculation"
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "external_validation_completed": {
+      "type": "boolean"
+    },
+    "stop_reason": {
+      "type": "string",
+      "enum": [
+        "workable_pause",
+        "budget_exhausted_clean",
+        "non_arbitrary_cut_closed",
+        "false_closure_violation"
+      ]
+    }
+  }
+}

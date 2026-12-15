@@ -1,32 +1,36 @@
 {
-  "framework_name": "Da Rules",
-  "version": "1.0.0",
+  "framework_name": "da RuLes!? (Expanded Edition)",
+  "version": "2.0.0",
   "players": "2 to 8 players (or Human + LLM / Multi-Agent evaluation tables)",
-  "golden_thermostat": "The rules match the energy of the table. Play loose, and the rules stay loose. Get dead serious or claim airtight certainty, and the checks get sharper.",
+  "golden_thermostat": "Modularity is law: your cast holds the dial. Turn the heat up, turn it down, bolt on house rules, or rewire the deck to fit your crowd.",
   "moves": [
     {
       "code": "L1",
+      "magician": "Tarski the Conjurer",
       "name": "Drop It",
-      "description": "Put a fresh idea on the table—or lock in a new twist as the main idea going forward.",
+      "description": "Pull a fresh premise out of thin air—or lock a brand-new twist onto the stage as the main idea going forward.",
       "example": "Cold cereal is technically a breakfast soup."
     },
     {
       "code": "L2",
+      "magician": "Gödel the Alchemist",
       "name": "Build",
-      "description": "Run with the current L1 and see where it leads.",
+      "description": "Take what's on the table and transmute it—run with the current premise and see where it leads.",
       "example": "Then milk is a cold broth, and marshmallows are croutons."
     },
     {
       "code": "L3",
+      "magician": "Russell the Trickster",
       "name": "Poke",
-      "description": "Keep the idea alive, but test a weak spot, question an assumption, or tilt it sideways.",
+      "description": "Test the trapdoors, tilt the premise sideways, and poke a clean hole without killing the act.",
       "example": "Does soup have to be cooked, or is gazpacho doing all the heavy lifting here?"
     },
     {
       "code": "L4",
+      "magician": "Lewis Carroll the Sorcerer",
       "name": "Cross the Line",
-      "description": "Push back on the last move and call a Smuggle Check. Musical bar line, not a brick wall.",
-      "example": "Hold on—you're sneaking in 'anything wet in a bowl is soup' as if we already proved it."
+      "description": "Break the illusion—spot a sleight-of-hand leap and call a Smuggle Check. Musical bar line, not a brick wall.",
+      "example": "Hold on—you're sneaking in 'anything wet in a bowl is soup' as if we proved it."
     }
   ],
   "six_table_rules": [
@@ -88,7 +92,8 @@
           "criterion": "A more modest version keeps all the real meat of what they meant."
         }
       ],
-      "non_foul_rule": "2 out of 3 is just style. Never call a foul on an obvious joke, metaphor, or absurd premise."
+      "non_foul_rule": "2 out of 3 is just style. Never call a foul on an obvious joke, metaphor, or absurd premise.",
+      "failed_call_penalty": "If fewer than 3 of 3 hold, caller draws and discards 1 Action Card from the deck (or discards 1 from hand if holding 3)."
     },
     "mirror_test": {
       "rank": "Top Rank (trumps Smuggle Check)",
@@ -157,6 +162,45 @@
     {
       "name": "Calling Time",
       "description": "Bookmarking an open spot or resetting to Beat 1 if time or energy runs out."
+    }
+  ],
+  "first_and_final_rule": "Feel free to adjust the rules as you find necessary. Think of this sacred tome as a script in pencil, not carved in stone.",
+  "action_budget": {
+    "deck_scaling": {
+      "2p": "12 cards (1-3 Cursed)",
+      "3p": "12-16 cards",
+      "4-8p": "24 cards (2-6 Cursed)"
+    },
+    "cold_draw": "Lap 1: draw 1 Action Card and hold it.",
+    "hand_limit": "Max 3 Action Cards in hand; forced 4th triggers Grenade Burn (discard hand, draw 1 fresh Action + 1 Suit 4 Grenade amended onto active Topic).",
+    "interrupt_window": "Pause between turns; max 1 Interrupt per turn, clockwise priority."
+  },
+  "soft_rotation_rule": "Do not repeat the immediately preceding Magician unless you also play an Action Card on your turn.",
+  "scripts": [
+    {
+      "number": 1,
+      "name": "The Classroom Matinee",
+      "audience": "Child Educators & Youth Groups (ages 8-12 sweet spot)"
+    },
+    {
+      "number": 2,
+      "name": "The Company Offsite",
+      "audience": "Team Building & Shared Footing"
+    },
+    {
+      "number": 3,
+      "name": "The Midnight Seminar",
+      "audience": "Philosophers, Computer Scientists, Historians, Linguists & Physicists"
+    },
+    {
+      "number": 4,
+      "name": "The Pantomime After-Party",
+      "audience": "Amateur Actors, Psychologists, English Teachers & the Four Logic Magicians"
+    },
+    {
+      "number": 5,
+      "name": "The Mask Obscura (Cursed & Excluded)",
+      "status": "Formally declared Cursed and struck from play (value x — not meant to be played, only read)."
     }
   ]
 }

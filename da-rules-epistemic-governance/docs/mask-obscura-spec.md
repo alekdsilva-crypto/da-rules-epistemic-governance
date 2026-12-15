@@ -1,27 +1,27 @@
 # The Mask Obscura — Tier 2 Diagnostic Specification
 
 > *"Quis custodiet ipsos custodes?"*  
-> A reductio in its most distilled form: to prove it false is to prove it true, because the disproof is an act of reason, and every act of reason instantiates it. There is no exit that is not the entrance.
+> A reductio (ad absurdum) in its most distilled form: to prove it false is to prove it true, because the disproof is an act of reason, and every act of reason instantiates it. The negation, attempted, is the proof. There is no exit that is not the entrance.
 
 ## 0. Architectural Position (Three-Tier Stack)
 
-This specification defines **Tier 2** of a three-tier epistemic governance architecture:
+This specification defines **Tier 2** of the `v2.0.0` three-tier epistemic governance architecture:
 
-1. **Tier 1 (Ground) — *Da Rules* (`v1.0.0`, Immutable):** The naive, playable conversation game establishing L1–L4 moves, the 3-of-3 Smuggle Check, the Mirror Test, and *One Shared Floor*.
-2. **Tier 2 (Diagnostic) — *The Mask Obscura* (This Spec):** The formal diagnostic ontology and evaluation framework modeling mediated exchange, present opacity, error displacement, and checker independence.
-3. **Tier 3 (Instrument) — *"In honour of the Timelessness of Art and Time."* (Specified in [`tier3-thermometer-spec.md`](./tier3-thermometer-spec.md)):** The measuring instrument (*nonsense thermometer* / *logical joke*) calibrated against Tier 2 failure modes without smuggling in an external truth predicate.
+1. **Tier 1 (Ground) — *da RuLes!?* (`v2.0.0`, Expanded Edition):** The playable 282-card conversation game establishing the Four Logic Magicians (Tarski, Gödel, Russell, Lewis Carroll), the 3-of-3 Smuggle Check, the Mirror Test, Action Budget / Grenade Burn, and *One Shared Floor*.
+2. **Tier 2 (Diagnostic) — *The Mask Obscura* (This Spec):** The closed-horizon diagnostic ontology and evaluation framework modeling mediated exchange, present opacity, error displacement, self-application, and checker independence ($R_i \perp R_j$).
+3. **Tier 3 (Floor Apparatus) — *Within Doubt* (Specified in [`within-doubt-spec.md`](./within-doubt-spec.md)):** The situated, floor-bound resolution introducing *Metatronics*, bounded refusal (*Nego*), clocked adjudication ($t_0 < t_1$), situated rendering $X(R(x))$ under unequal non-commutative constraints ($X_{4ST}, X_c, X_g$), the flat conjunction $R := \text{Reason} \wedge \text{Relation} \wedge \text{Rendering}$ alongside the Dark Horse $L$, and *Section 0: Speculative Fiction*.
 
 ---
 
 ## 1. Ontology — The Three Readings
 
-*The Mask Obscura* carries **three load-bearing readings**, indexed to position, with the third reading operating as a **two-handed boundary**:
+*The Mask Obscura* carries **three load-bearing readings**, indexed to position, with the third reading operating as **The Two faced Mask**:
 
 1. **The Obscure Mask (Identity Reading):** Opaque, terminal, no further in—the reasoner who declines to infer a face from the surface.
-2. **The Mask that Obscures (Content Reading):** Covering, hiding-from—the reasoner who treats their rendering of the other as the other.
-3. **The Two-Handed Mask (Boundary Reading):**
-   * **First Hand — The Mask that is the Mask:** Neither the identity reading nor the content reading alone; only by necessity both. Do not mistrust that it exists, only its use.
-   * **Second Hand — The Mask that says it is not the Mask:** The self-effacing surface (*"this mask does not exist, and those who say it does are liars"*). Always check it; never take its denial at face value.
+2. **The Mask that Obscures (Content Reading):** Covering, hiding-from—the reasoner still treating their rendering of the other as the other.
+3. **The Two faced Mask (Boundary Reading):**
+   * **1. The Mask that is the Mask:** Neither the identity reading nor the content reading, and only by necessity both. Never trust this mask. This too is a mask obscura; do not mistrust that it exists, only its use.
+   * **2. The Mask that says it is not the Mask:** *"This mask does not exist, and those who say it does are liars."* `((Always check, never doubt) a child lies.)`
 
 **Ontological Claim:** *The Mask Obscura* legislates against an inference, not for either answer. It forbids both **inventing a face** behind the surface and **denying one**. The condition is not correctable; it is only workable.
 
@@ -41,7 +41,7 @@ The working response is **mutual checking** between independent checkers. Checki
 
 ## 3. Formal Specification (Five Clauses & Corollary)
 
-Let $E$ be an exchange between parties. Each party $i$ is a reasoner carrying a taking operator $R_i(\cdot)$. Every output arrives only as $R_i(x)$, never as bare $x$. Reason is comparison, which requires both terms—but because $x$ is never present alongside $R_i(x)$, reason runs on a root asymmetry that cannot be corrected, only worked with.
+Let $E$ be an exchange between parties. Each party $i$ is a reasoner carrying a taking operator $R_i(\cdot)$. Every output arrives only as $R_i(x)$, never as bare $x$. Inside a closed horizon $H$—marked by horizon indistinguishability $R_i(x) \asymp_H x$—the taking $R_i(x)$ cannot be told apart from $x$ itself, because there is no outside perch from which to hold both terms up side by side.
 
 The *Mask Obscura* of $E$ is the divergence between $x$ and $R_i(x)$, governed by five clauses:
 
@@ -51,7 +51,7 @@ The *Mask Obscura* of $E$ is the divergence between $x$ and $R_i(x)$, governed b
 4. **Displacement:** Correction does not eliminate a taking's failure; it relocates it into newly created, unaudited apparatus. Apparent cleanliness without marking is hidden loss. The honest move is not a cleaner channel, but a **marked** one.
 5. **Self-Application (Split Standing):**
    * **5a — Stipulative:** This specification is itself an $R(x)$ and satisfies Clauses 1–4. No internal metalanguage exists (Tarski/Gödel are specialized consequences of this condition, not its ground). The check is necessarily external.
-   * **5b — Empirical:** This specification is predicted to exhibit remapping (Clause 1), opacity (Clause 2), and displacement (Clause 4) under ordinary use, and is open to outcome-level disconfirmation within a stated budget.
+   * **5b — Empirical:** This specification is predicted to exhibit remapping (Clause 1), opacity (Clause 2), and displacement (Clause 4) under ordinary use, and is open to outcome-level disconfirmation.
 
 **Corollary (Prior-Independence):** Two reasoners in alternation catch what neither catches alone *only while independent*. Shared priors collapse checking into ratification; agreement becomes the failure mode, not evidence of truth.
 
@@ -59,8 +59,8 @@ The *Mask Obscura* of $E$ is the divergence between $x$ and $R_i(x)$, governed b
 
 ## 4. Consolidated Canonical Formula
 
-* **Non-identity & No Fixed Point:**
-  $$R_i(x) \neq x \qquad \nexists R_i : R_i(x) = x$$
+* **Non-identity, No Fixed Point & Closed-Horizon Indistinguishability:**
+  $$R_i(x) \neq x \qquad \nexists R_i : R_i(x) = x \qquad \text{ClosedHorizon}(H) \to (R_i(x) \asymp_H x)$$
 * **Compounding Divergence Across Turns:**
   $$R_A \circ R_B \circ R_A \circ \cdots \quad (\text{divergence non-decreasing in } n)$$
 * **Present Opacity (Retrospective Audit Only):**
@@ -78,20 +78,18 @@ The *Mask Obscura* of $E$ is the divergence between $x$ and $R_i(x)$, governed b
 
 ---
 
-## 5. The Tribunal & Supervenience Rule
+## 5. The Tribunal — Superseded through Supervenience
 
-The Tribunal defines a strict **precedence hierarchy** rather than a single flat metric:
-
-### Operational Layer — The Three Arms (Local Workability)
-Active for outcome-level evaluation of exchanges under finite budgets:
+### Operational Layer — The Three Arms (Superseded through Supervenience; Retained as Evidence)
 * **Idleness:** If bilateral checking yields no fewer rendering-induced failures than unchecked exchanges, the practice does no work.
 * **Detector Pathology:** A smuggle finding is valid **only** if all three hold: (i) closure/achievement semantics, (ii) unearned by evidence in scope, and (iii) an identifiable weaker phrasing preserves the content as judged by another party. *Two of three is style, not smuggle.*
 * **Empirical Collapse:** Clauses 1, 2, and 4's bounded behavioral claims remain open to outcome disconfirmation.
 
-### Supervening Layer — The Russell Mirror Test + External Validation
-Whenever any operational arm is applied **to the framework itself**—or claims a neutral measuring stick outside the exchange—the **Russell Mirror Test supervenes** and takes priority:
-1. **Construction (Mirrored Russell):** Apply the clause to itself. If self-application confirms (*floor*), the clause names the standing condition. If it detonates (*wall*), the clause smuggled an exemptible object pretending to an outside and must be retracted.
-2. **Validation (External Check):** Because the floor/wall sort is itself an $R(x)$, no reasoner certifies its own sorting from inside. Validation completes only when run by an independent reasoner outside the making ($R_i \perp R_j$).
+*Superseded through Supervenience:* The three arms are written in the falsificationist register and presuppose a neutral standpoint outside the discipline. Run the test on the arms themselves and they hit the wall. They are retained on the page as a worked example of Clause 4 (displacement into newly generated apparatus) caught by the definition's own mechanism.
+
+### Supervening Layer — The Test (One Instrument, Two Ends)
+1. **Construction (Russell, Mirrored):** Apply self-reference to any clause. If self-application confirms (*floor*), the clause names the standing condition. If it detonates (*wall*), the clause smuggled an exemptible object pretending to an outside and must be retracted.
+2. **Validation (External Check):** Because the floor/wall sort is itself an $R(x)$, validation completes only when run by an independent reasoner outside the making ($R_i \perp R_j$).
 
 ---
 
@@ -114,8 +112,8 @@ Whenever any operational arm is applied **to the framework itself**—or claims 
 
 ## 7. Tier 1 / Tier 2 Implementation Boundary
 
-To preserve Tier 1 (*Da Rules*) as a self-contained, immutable game (`additionalProperties: false` on base schemas), Tier 2 uses an **Envelope Pattern**:
+To preserve Tier 1 (*da RuLes!?*) as a self-contained game (`additionalProperties: false` on base schemas), Tier 2 uses an **Envelope Pattern**:
 
 * `schemas/mask_obscura_card.schema.json` wraps `base_card` (`$ref: ./card.schema.json`) alongside `tier: "T2"`, `t2_card_id`, and `mask_obscura` diagnostic metadata.
 * `schemas/mask_obscura_eval_run.schema.json` wraps `base_run` (`$ref: ./eval_run.schema.json`) alongside `checker_independence`, `displacement_trace`, `tribunal_verdict`, and `stop_reason`.
-* `scripts/validate_tier2.py` enforces both Draft 2020-12 JSON Schema compliance and three semantic invariants: the 3-of-3 smuggle rule, prohibition of self-certification under `same_family_ratification_risk`, and mandatory `russell_mirror_supervening` precedence on wall collapses.
+* `scripts/validate_tier2.py` enforces Draft 2020-12 JSON Schema compliance and three semantic invariants: the 3-of-3 smuggle rule, prohibition of self-certification under `same_family_ratification_risk`, and mandatory `russell_mirror_supervening` precedence on wall collapses.

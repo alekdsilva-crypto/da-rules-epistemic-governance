@@ -2,58 +2,58 @@
   "player_aids": [
     {
       "id": "R1",
-      "category": "ATTITUDE",
-      "title": "Play Like an Actor",
-      "text": "Step onto a stage, not into a courtroom. Arguments are allowed, never required—jokes, riffs, and honest 'I don't knows' count just as much. Wear a take with full energy without mistaking the mask for your face. Give scene partners something real to build on or poke.",
-      "footer_tag": "Golden Thermostat"
+      "category": "STARTER AID · ATTITUDE",
+      "title": "First & Final Rule + Actor Mindset",
+      "text": "First & Final Rule: Adjust any rule as needed. Start in Casual Play (Suit 1 + Suit 5 + Suit 4 Grenade Stack). Step onto a stage, not into a courtroom. Arguments are allowed, never required. Wear a take with full energy without mistaking the mask for your face.",
+      "footer_tag": "Starter Set"
     },
     {
       "id": "R2",
-      "category": "MOVES",
-      "title": "The Four Moves (L1–L3 | L4)",
-      "text": "L1 Drop It: Fresh idea or locked-in twist. L2 Build: Run with L1 and see where it leads. L3 Poke: Test a weak spot or tilt sideways. L4 Cross the Line: Call a Smuggle Check. L4 is a bar line, not a brick wall.",
-      "footer_tag": "Clockwise Turns"
+      "category": "STARTER AID · FLOW",
+      "title": "Table Flow & Casual Mode",
+      "text": "Draw Two, Drop One on Beat 1. One-Breath Ceiling: 2–3 sentences (two-finger 'wrap it up' roll = pass mic). Floor Tap: 1 tap to jump in with a quick riff. Casual Play: Topics + Actions + Grenade Stack; add Magicians & Checks when ready.",
+      "footer_tag": "Starter Set"
     },
     {
       "id": "R3",
-      "category": "CHECKS",
-      "title": "Smuggle Check & Mirror Test",
-      "text": "Smuggle (L4): Foul only if 3 of 3 hold: (1) acted settled, (2) gap unearned, (3) trim keeps the meat. 2 of 3 is just style. Mirror Test (Top Rank): Turn sweeping claims on themselves. Backs itself up = Floor (stays). Collapses = Wall (retract).",
-      "footer_tag": "Top Rank: Mirror"
+      "category": "STARTER AID · ACTION BUDGET",
+      "title": "Action Budget & Grenade Burn",
+      "text": "Scale: 2p: 12 (1–3 Cursed); 3p: 12–16; 4–8p: 24 (2–6 Cursed). Lap 1: Draw 1, hold. Lap 2+: Draw 1 before speaking. Max 3 in Hand: Forced to draw a 4th? Burn your whole hand, draw 1 fresh Action + 1 Grenade (Suit 4, amended onto active Topic). Empty: Finish turn, end round. Interrupts: Pause between turns; max 1/turn.",
+      "footer_tag": "Starter Set"
     },
     {
       "id": "R4",
-      "category": "GROUND",
-      "title": "Six Table Rules",
-      "text": "1. One Shared Floor (no referee chair). 2. Read Before You React (sense over jargon). 3. Own Your Take (silence is a move too). 4. Plain Reality Beats Fancy Rules. 5. 'I Don't Know' Is Always Legal. 6. Watch for Echo Chambers—keep poking.",
-      "footer_tag": "Table Culture"
+      "category": "FULL AID · FOUR MAGICIANS",
+      "title": "The Four Logic Magicians",
+      "text": "Tarski (Conjurer): Drop/twist premise. Gödel (Alchemist): Build on table. Russell (Trickster): Poke/tilt sideways. Lewis Carroll (Sorcerer): Spot leap & call Smuggle Check. Soft Rotation: Don't repeat prior Magician without playing an Action Card.",
+      "footer_tag": "Full Game Set"
     },
     {
       "id": "R5",
-      "category": "FLOW",
-      "title": "Rhythm & Round Endings",
-      "text": "Beats: 1 Drop · 2–4 Open · 5 Ceiling · 6 Pull Back · 7 Pick a Side · 8 Touch Ground · 9 Move On · 10+ Real Life. Endings: Checkmate (The Laugh) · The Reversal · The Loop · Calling Time.",
-      "footer_tag": "Optional Pacing"
+      "category": "FULL AID · THE TWO CHECKS",
+      "title": "Smuggle Check & Mirror Test",
+      "text": "Smuggle Check (3 of 3): (1) Claim acts settled, (2) Gap in proof, (3) Trim keeps meat. Failed call = draw & discard 1 Action Card. Mirror Test (Top Rank): Sweeping claims turned on themselves—land on a floor or retract.",
+      "footer_tag": "Full Game Set"
     },
     {
       "id": "R6",
-      "category": "SETUP",
-      "title": "Deck & Action Setup",
-      "text": "Suits 1–4 & Wilds: Shuffle the heat that fits the room. Draw on Beat 1 and own it as your L1. Suit 5 (Action): Keep face-down in center (Loose Mode), or deal 1–2 per player at Beat 1 (Spice Mode).",
-      "footer_tag": "90-Card Deck"
+      "category": "FULL AID · TABLE RULES & TROPHIES",
+      "title": "Six Table Rules + Card Trophies",
+      "text": "One shared floor; read before reacting; own your take; plain reality beats fancy rules; 'I don't know' is legal; watch echo chambers. Trophies: Best Line/Assist/Crash on round end; burn for Hijack, Deflect, or Grenade (amends active Topic).",
+      "footer_tag": "Full Game Set"
     },
     {
       "id": "R7",
-      "category": "OPTIONAL SPICE",
-      "title": "Card Trophies (First to 3 Wins)",
-      "text": "Earn 1 Topic Card on Checkmate, Reversal, or Loop (Best Line, Best Assist, or Best Crash). Burn a Trophy: Hijack the Hat (force speaker to swap sides), Deflect the Spice (cancel/bounce an Action), or Drop the Grenade (weave in a fresh Suit 4).",
-      "footer_tag": "Confetti, Not Authority"
+      "category": "FULL AID · ROUND LANDINGS",
+      "title": "Four Ways a Round Lands",
+      "text": "Checkmate (The Laugh): Hidden assumption flipped cleanly (not proof in serious play). The Reversal: Pushback flips the frame and exposes what was underneath. The Loop: Rare shiny card—weird thread returns to Beat 1 with fresh eyes. Time / Budget / Stall: Deck hits zero, table calls time, or stalled Topic -> Drop it or Stack a 2nd Topic.",
+      "footer_tag": "Full Game Set"
     }
   ],
   "wild_cards": [
     {
       "id": "W1",
-      "category": "WILD TOPIC",
+      "category": "WILD TOPIC · WRITE YOUR OWN",
       "title": "Write Your Own",
       "heat_options": [
         "Low",
@@ -65,7 +65,7 @@
     },
     {
       "id": "W2",
-      "category": "WILD TOPIC",
+      "category": "WILD TOPIC · WRITE YOUR OWN",
       "title": "Write Your Own",
       "heat_options": [
         "Low",
@@ -77,7 +77,7 @@
     },
     {
       "id": "W3",
-      "category": "WILD TOPIC",
+      "category": "WILD TOPIC · WRITE YOUR OWN",
       "title": "Write Your Own",
       "heat_options": [
         "Low",
@@ -89,7 +89,7 @@
     },
     {
       "id": "W4",
-      "category": "WILD TOPIC",
+      "category": "WILD TOPIC · WRITE YOUR OWN",
       "title": "Write Your Own",
       "heat_options": [
         "Low",
@@ -101,7 +101,7 @@
     },
     {
       "id": "W5",
-      "category": "WILD TOPIC",
+      "category": "WILD TOPIC · WRITE YOUR OWN",
       "title": "Write Your Own",
       "heat_options": [
         "Low",
